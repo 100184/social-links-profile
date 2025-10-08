@@ -1,0 +1,121 @@
+body {
+    margin: 25px;
+    background-color: rgb(20, 20, 20);
+}
+
+
+.big-box {
+    background-color: rgb(29, 29, 29);
+    text-align: center;
+    width: 20%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 15px;
+    height: auto;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 200px;
+}
+
+.image img {
+    border-radius: 50%;
+    width: 20%;
+}
+
+.title1 {
+    color: rgb(225, 225, 225);
+}
+
+.greentext {
+    color: rgb(208, 230, 131);
+}
+
+.titletext {
+    color: rgb(198, 198, 198);
+}
+
+.git, .front, .link, .twit, .insta {
+    color: rgb(225, 225, 225);
+    border-radius: 15px;
+    height: auto;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-bottom: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    font-weight: 900;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.git {
+    background-color: rgb(45, 45, 45);
+}
+
+.front {
+        background-color: rgb(45, 45, 45);
+}
+
+.link {
+        background-color: rgb(45, 45, 45);
+}
+
+.twit {
+        background-color: rgb(45, 45, 45);
+}
+
+.insta {
+        background-color: rgb(45, 45, 45);
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .big-box {
+        width: 95%;
+        margin-top: 100px;
+    }
+
+    .image img {
+        width: 50%;
+    }
+
+    .title1 {
+        font-size: 1.3rem;
+    }
+
+    .greentext {
+        font-size: 0.95rem;
+    }
+
+    .titletext {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .big-box {
+        width: 100%;
+        padding: 15px;
+        margin-top: 50px;
+    }
+
+    .image img {
+        width: 60%;
+    }
+
+    .title1 {
+        font-size: 1.1rem;
+    }
+
+    .greentext, .titletext {
+        font-size: 0.85rem;
+    }
+
+    .git, .front, .link, .twit, .insta {
+        width: 90%;
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+}
